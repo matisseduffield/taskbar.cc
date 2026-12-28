@@ -164,7 +164,7 @@ if(matchMedia('(hover:hover)').matches&&!calm){let q=0,m=0,n=0;const f=()=>{n+=(
 /* pictures ready before they are needed */
 addEventListener('load',()=>setTimeout(async()=>{for(const i of $$('section img'))await i.decode?.().catch(()=>{})},600));
 document.addEventListener('click',e=>{const d=e.target.closest('.dl');if(d){d.classList.remove('go');d.offsetWidth;d.classList.add('go')}});
-$('.play').addEventListener('click',()=>{const b=$('.vid'),v=document.createElement('video');Object.assign(v,{src:'/img/video2.mp4',controls:true,playsInline:true,poster:'/img/still.webp',ariaLabel:'All eight apps in 80 seconds, no sound. Drawn by the apps themselves, with made-up content.'});b.replaceChildren(v);v.play().catch(()=>{})});
+$('.play').addEventListener('click',()=>{const b=$('.vid'),v=document.createElement('video');Object.assign(v,{src:'/img/video3.mp4',controls:true,playsInline:true,poster:'/img/still.webp',ariaLabel:'All eight apps in 80 seconds, no sound. Drawn by the apps themselves, with made-up content.'});b.replaceChildren(v);v.play().catch(()=>{})});
 $$('#bar a').forEach((a,i)=>{const r=a.getBoundingClientRect();a.style.setProperty('--i',i);a.style.setProperty('--dx',(innerWidth/2-r.left-r.width/2)*.35+'px')});
 if(!calm&&at()=='home'){document.body.classList.add('in');setTimeout(()=>document.body.classList.remove('in'),1300)}
 go();if(!calm&&cur()=='home')setTimeout(()=>{if(cur()=='home'&&!$('video')){document.body.classList.add('hop');setTimeout(()=>document.body.classList.remove('hop'),1200)}},3200)}
