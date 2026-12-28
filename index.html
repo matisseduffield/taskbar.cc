@@ -171,11 +171,14 @@ on('charge',b=>{const n=b.dataset.n;if(b.classList.contains('ch'))return;if(CH[n
 /* Scenes */
 let made={},way=0,Zi=0,wT,wNow;const Sk=$('#sky'),paint=s=>{if(!made[s]){const d=made[s]=document.createElement('div');d.className='sk';d.innerHTML=sky(s);d.L=$$('.l',d);Sk.append(d)}return made[s]},
 slide=(d,a,b,ms)=>d.L.forEach(l=>l.animate({translate:[a*l.dataset.z+'px',b*l.dataset.z+'px']},{duration:ms,easing:'cubic-bezier(.2,.8,.3,1)',fill:'forwards'})),
+gone=e=>{e.classList.remove('vis');e.getAnimations({subtree:true}).forEach(a=>a.cancel());e.L.forEach(l=>l.style.transform='')},
+/* what is fully covered goes, and never more than three on top of each other */
+trim=()=>{const v=Object.values(made).filter(e=>e.classList.contains('vis')).sort((a,b)=>a.style.zIndex-b.style.zIndex);let n=v.length-1;while(n>0&&performance.now()-v[n].t<340)n--;n=Math.max(n,v.length-2);v.slice(0,Math.max(0,n)).forEach(gone);v[n]?.getAnimations().forEach(a=>a.cancel())},
 wall=s=>{const d=paint(s);$$('.sc').forEach(b=>b.classList.toggle('on',b.dataset.s==s));if(wNow==s)return;const o=made[wNow],W=Math.min(90,innerWidth*.13)*way;wNow=s;for(const k in made)made[k].classList.toggle('on',k==s);
 if(calm||!o){for(const k in made)made[k].classList.toggle('vis',k==s);return}
-if(d.classList.contains('vis')){for(const k in made)if(made[k]!=d&&made[k].classList.contains('vis')&&+made[k].style.zIndex>+d.style.zIndex)made[k].animate({opacity:[getComputedStyle(made[k]).opacity,0]},{duration:260,fill:'forwards'});d.getAnimations().forEach(a=>a.cancel())}else{d.classList.add('vis');d.animate({opacity:[0,1]},{duration:380,easing:'ease-out'})
+trim();if(d.classList.contains('vis')){for(const k in made)if(made[k]!=d&&made[k].classList.contains('vis')&&+made[k].style.zIndex>+d.style.zIndex)made[k].animate({opacity:[getComputedStyle(made[k]).opacity,0]},{duration:260,fill:'forwards'});d.getAnimations().forEach(a=>a.cancel())}else{d.classList.add('vis');d.t=performance.now();d.animate({opacity:[0,1]},{duration:340,easing:'ease-out'})
 d.style.zIndex=++Zi;if(way){slide(d,W,0,700);slide(o,0,-W,700)}}
-clearTimeout(wT);wT=setTimeout(()=>{for(const k in made)if(k!=wNow){const e=made[k];e.classList.remove('vis');e.getAnimations({subtree:true}).forEach(a=>a.cancel());e.L.forEach(l=>l.style.transform='')}},720)};let scene='';
+clearTimeout(wT);wT=setTimeout(()=>{for(const k in made)if(k!=wNow)gone(made[k])},400)};let scene='';
 on('scenes',b=>{scene=scene==b.dataset.s?'':b.dataset.s;wall(scene||'scenes')});
 /* Tidy */
 let cl=0;const td=()=>{setR($('#dc'),cl?76:81);setR($('#dd'),56)};
