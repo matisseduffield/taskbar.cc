@@ -155,3 +155,16 @@ body.hop .k a .lg{animation:hop .5s calc(var(--i)*.06s) both cubic-bezier(.3,.7,
 
 .pics picture{display:contents}.pics source{display:none}.pics picture>img{display:block;width:100%;height:auto;border-radius:22px}@media(max-width:620px){.pics picture>img{aspect-ratio:1/.8}}
 
+/* built in Rust: light.py */
+#more .light{margin-top:52px;padding:34px 36px 26px;border-radius:22px;background:radial-gradient(900px 520px at 18% 0,#2b3a4a,#171c23 70%);box-shadow:inset 0 0 0 1px #ffffff1f}.light+.r{margin-top:32px!important}#more .light h2{font-size:30px;margin:0 0 8px}#more .light ul{display:grid;grid-template-columns:1fr;gap:12px;margin:12px 0 18px}
+.light li{display:block;border-radius:16px;background:#ffffff0d}.lh,.light li>div{display:grid;grid-template-columns:auto 1fr repeat(3,128px);align-items:center;column-gap:14px;padding:0 20px}.lh{margin-top:22px}.lh i:first-child{grid-column:3}.light i{font-style:normal;text-align:right;white-space:nowrap}
+.lh i{font-size:13px;color:#ffffff8c}.lh b{display:block;font-size:15.5px;font-weight:600;color:#ffffffe6}.light .us{min-height:80px;border-radius:16px;background:linear-gradient(90deg,#34c16b2e,#34c16b14)}.light .them{min-height:56px}.light img{display:block;flex:none}.light span{display:flex;gap:6px;min-width:30px}
+.light u{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.light li{position:relative}.us i{font-size:24px;font-weight:600;letter-spacing:-.02em;color:#5fe39a}.them i{font-size:19px;font-weight:600;letter-spacing:-.01em;color:#ffffffa0}
+#more .light li p{font-size:15px;color:#ffffffa0;white-space:nowrap}#more .light li b{font-size:19px;margin:0;color:#fff}
+.light>a{font-size:14px;color:#a9aeb3;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#ffffff59}.light>a:hover{color:#fff}
+#more .lr{display:none}
+@media(max-width:920px){#more .light{padding:26px 20px 20px;margin-top:40px}#more .light h2{font-size:24px}.lh,.light li>div{grid-template-columns:auto 1fr repeat(3,104px);column-gap:12px;padding:0 16px}.us i{font-size:21px}.them i{font-size:17px}}
+@media(max-width:700px){#more .light{padding:22px 14px 18px}#more .light h2,#more .light>p,.light>a{margin-inline:4px}.lh{display:none!important}#more .lr{display:block;margin-top:14px;font-size:13px}
+.light li>div{grid-template-columns:repeat(3,1fr);column-gap:8px;padding:12px 14px!important;row-gap:10px;min-height:0!important}.light li>div>img,.light span{grid-column:1/4;grid-row:1;justify-self:start}.light li>div>p{grid-column:1/4;grid-row:1;padding-left:56px}.light .them>p{padding-left:42px}.light .them span:has(img+img)+p{padding-left:78px}
+.light .us img{width:44px;height:44px}.light i{text-align:left}.light li u{position:static;display:block;width:auto;height:auto;clip-path:none;font-size:12.5px;font-weight:500;letter-spacing:0;text-decoration:none;color:#ffffff8c}.us i{font-size:21px}.them i{font-size:17px}#more .light li p{font-size:14px}#more .light li b{font-size:17px}}
+@media(max-width:350px){#more .light li>div{padding-inline:12px!important}#more .light .them p{font-size:12.5px;padding-left:72px!important}#more .light .them span:not(:has(img+img))+p{padding-left:42px!important}}
