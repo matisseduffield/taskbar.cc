@@ -248,7 +248,7 @@ const id=(d.href.match(/duffield\/(\w+)\//)||[])[1];if(!document.documentElement
 e.preventDefault();const u='https://taskbar.cc/'+id+'/',l=$('.ph i',d),say=t=>{l.textContent=t;clearTimeout(d.t);d.t=setTimeout(()=>l.textContent='Share link',2200)};
 try{if(navigator.share)return await navigator.share({title:APPS.find(a=>a.id==id).name+' for Windows',url:u})}catch(x){if(x.name=='AbortError')return}
 try{await navigator.clipboard.writeText(u);say('Link copied')}catch{say('taskbar.cc/'+id)}});
-$('.play').addEventListener('click',()=>{const b=$('.vid'),v=document.createElement('video');Object.assign(v,{src:'/img/video8.mp4',controls:true,playsInline:true,poster:'/img/still2.webp',ariaLabel:'All nine apps in under two minutes, no sound. Drawn by the apps themselves, with made-up content.'});b.replaceChildren(v);v.play().catch(()=>{})});
+$('.play').addEventListener('click',()=>{const b=$('.vid'),v=document.createElement('video');Object.assign(v,{src:'/img/video9.mp4',controls:true,playsInline:true,poster:'/img/still2.webp',ariaLabel:'All nine apps in under two minutes, no sound. Drawn by the apps themselves, with made-up content.'});b.replaceChildren(v);v.play().catch(()=>{})});
 $$('#bar a').forEach((a,i)=>{const r=a.getBoundingClientRect();a.style.setProperty('--i',i);a.style.setProperty('--dx',(innerWidth/2-r.left-r.width/2)*.35+'px')});
 if(!calm&&at()=='home'){document.body.classList.add('in');setTimeout(()=>document.body.classList.remove('in'),1300)}
 go();if(!calm&&cur()=='home')setTimeout(()=>{if(cur()=='home'&&!$('video')){document.body.classList.add('hop');setTimeout(()=>document.body.classList.remove('hop'),1200)}},3200)}
