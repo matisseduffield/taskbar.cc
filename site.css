@@ -142,6 +142,12 @@ body.hop .k a .lg{animation:hop .5s calc(var(--i)*.06s) both cubic-bezier(.3,.7,
 .b .gdr{font-size:1em;position:relative;flex:none}.hr2 .gdr img{display:block}.gdr i{position:absolute;right:-.85em;bottom:-.85em;width:2.75em;height:2.75em;display:grid;place-items:center;border-radius:50%;background:#34C16B;border:.3em solid #1c3634;color:#fff;transition:background .22s}.gdr i .i{width:1.5em;height:1.5em;stroke-width:3.400}.up .gdr i{background:#3F82EE}
 .cu{position:relative}.cu [data-l]{position:absolute;right:.4em;top:.4em;width:3.5em;height:3.5em;display:grid;place-items:center;border-radius:1em;color:#9CA1A6}.cu [data-l] .i{width:2em;height:2em}@media(hover:hover){.cu [data-l]:hover{background:#ffffff14}}
 
+.eg{position:fixed;z-index:4;top:calc(50% - 32px);width:46px;height:84px;margin-top:-42px;border-radius:16px;display:none;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:#0c151c8c;box-shadow:inset 0 0 0 1px #ffffff24;transition:background .14s,opacity .2s,visibility .2s}.pv{left:14px}.nx{right:14px}.eg>svg{width:15px;height:15px;flex:none;transition:transform .14s}.eg span{display:block;width:26px;height:26px}.eg span svg{display:block;width:26px;height:26px}.eg span:empty{display:none}.eg:hover{background:#0c151cd9}.nx:hover>svg{transform:translateX(3px)}.pv:hover>svg{transform:translateX(-3px)}.eg.zz,.rd .eg{opacity:0;visibility:hidden}
+@media(min-width:1260px) and (min-height:521px) and (orientation:landscape) and (hover:hover){.eg{display:flex}}
+@media(min-width:1260px) and (max-width:1380px) and (orientation:landscape) and (hover:hover){#stash{--f:min(230px,calc((100svh - 112px)/2.167))}.pv{left:10px}.nx{right:8px}}
+.hvr{display:none}@media(hover:hover){.hvr{display:inline}.tch{display:none}}
+@media(min-width:1900px) and (min-height:1000px) and (hover:hover){.eg{width:60px;height:110px;margin-top:-55px;border-radius:20px;gap:9px}.eg span,.eg span svg{width:36px;height:36px}.eg>svg{width:19px;height:19px}.pv{left:22px}.nx{right:22px}}
+
 /* an app's own page: what it does, sliding over the wallpaper */
 #more{position:relative;z-index:5;margin-top:calc(100svh + 8px);background:#101315;border-radius:28px 28px 0 0;box-shadow:0 -1px 0 #ffffff24,0 -20px 60px #0006;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}#more:empty{display:none}
 #more .in{width:min(1100px,100%);margin:0 auto;padding:76px 40px 72px}
