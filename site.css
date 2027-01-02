@@ -14,7 +14,7 @@ nav{position:fixed;inset:auto 0 0;z-index:9;background:#0c151ce0;border-top:1px 
 @media(max-width:920px){.k{gap:0;height:62px;padding:0 4px}.k a{flex:1;max-width:50px;height:48px}.k .lg{width:29px;height:29px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media(orientation:portrait){.sk .ob{transform:translate(175px,-315px)}}
-.dl>span{display:flex;align-items:center;gap:inherit}.dl b{font-weight:600;line-height:1.15;text-align:left}.dl i{font-style:normal}.sh{overflow:visible}.dl small{display:block;font-size:11.5px;font-weight:500;color:#5b6166}.dl .ph,html.ph .dl .pc{display:none}html.ph .dl .ph{display:flex}
+.dl>span{display:flex;align-items:center;gap:inherit}.dl b{font-weight:600;line-height:1.15;text-align:left}.dl i{font-style:normal}.sh{overflow:visible}.ghm{width:20px;height:20px}.dl small{display:block;font-size:11.5px;font-weight:500;color:#5b6166}.dl .ph,html.ph .dl .pc{display:none}html.ph .dl .ph{display:flex}
 #sky{position:fixed;inset:0 0 auto;height:100lvh}#sky>div{position:absolute;inset:0;overflow:hidden;display:none}#sky>div.vis{display:block;will-change:transform}
 .bg,.l{position:absolute;inset:0;overflow:hidden}.l{--e:min(150px,22vw);inset:0 calc(var(--z)*var(--e)*-1);will-change:transform}.bg svg,.l svg{position:absolute;top:0;left:-9vw;width:118vw;height:100%;overflow:visible}.l svg{left:calc(var(--z)*var(--e) - 9vw)}#sky.rel .l{transition:transform var(--ms,.2s) cubic-bezier(.22,.8,.3,1)}.flat .l,.flat .tw{will-change:auto}
 main{position:fixed;inset:0 0 auto;height:calc(100svh - 64px - env(safe-area-inset-bottom,0px));width:min(1180px,100%);margin:0 auto;--w:min(380px,calc(100vw - 40px),calc((100svh - 110px)*.8))}
@@ -147,6 +147,7 @@ body.hop .k a .lg{animation:hop .5s calc(var(--i)*.06s) both cubic-bezier(.3,.7,
 @media(min-width:1260px) and (max-width:1380px) and (orientation:landscape) and (hover:hover){#stash{--f:min(230px,calc((100svh - 112px)/2.167))}.pv{left:10px}.nx{right:8px}}
 .hvr{display:none}@media(hover:hover){.hvr{display:inline}.tch{display:none}}
 @media(min-width:1900px) and (min-height:1000px) and (hover:hover){.eg{width:60px;height:110px;margin-top:-55px;border-radius:20px;gap:9px}.eg span,.eg span svg{width:36px;height:36px}.eg>svg{width:19px;height:19px}.pv{left:22px}.nx{right:22px}}
+html:not(.ph) .gho{display:none!important}
 
 /* an app's own page: what it does, sliding over the wallpaper */
 #more{position:relative;z-index:5;margin-top:calc(100svh + 8px);background:#101315;border-radius:28px 28px 0 0;box-shadow:0 -1px 0 #ffffff24,0 -20px 60px #0006;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}#more:empty{display:none}
