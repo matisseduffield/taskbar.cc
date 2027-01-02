@@ -166,6 +166,9 @@ a.gb:hover{background:#22282bf2;transform:none}a.gb:active{transform:scale(.97)}
 @media(max-width:350px){.get{gap:6px}.get .gb{font-size:13px}.gb small,.gb.dl small{font-size:10px;letter-spacing:-.01em}.g4 .gb small,.g4 .gb.dl small{font-size:9.500px}}
 @media(max-height:520px) and (orientation:landscape){.t .get{max-width:270px;gap:6px}.t .g4{max-width:290px}.g4 .gb.dl small{font-size:9.500px;letter-spacing:-.02em}}
 
+/* the way to GitHub */
+.hub{display:flex;align-items:center;justify-content:center;gap:9px;color:#fff;font-weight:600;font-size:14px;white-space:nowrap;transition:background .14s,transform .14s}.hub svg{width:20px;height:20px;display:block}.hub:active{transform:scale(.96)}
+.hub{position:fixed;z-index:10;right:16px;bottom:calc(11px + env(safe-area-inset-bottom,0px));height:40px;padding:0 14px 0 11px;border-radius:12px}.hub:hover{background:#ffffff1c}@media(max-width:900px){.hub{width:40px;padding:0}.hub span{display:none}}@media(max-width:699px){.hub{position:absolute;z-index:5;top:14px;right:14px;bottom:auto;border-radius:13px;background:#0e1214b3;box-shadow:inset 0 0 0 1px #ffffff1f}}
 /* an app's own page: what it does, sliding over the wallpaper */
 #more{position:relative;z-index:5;margin-top:calc(100svh + 8px);background:#101315;border-radius:28px 28px 0 0;box-shadow:0 -1px 0 #ffffff24,0 -20px 60px #0006;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}#more:empty{display:none}
 #more .in{width:min(1100px,100%);margin:0 auto;padding:76px 40px 72px}
